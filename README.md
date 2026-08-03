@@ -5,7 +5,7 @@ A web-based video player built using **HTML**, **CSS**, and **JavaScript**. This
 
 ## Screenshot
 
-![Video Player](screenshot.png)
+![Video Player](screenshot1.png)
 
 ##  Features
 
